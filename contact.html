@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Haven Travels for custom tours, stay booking, car rental, and travel planning.">
+  <title>Contact - Haven Travels</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" data-header>
+    <a class="brand" href="index.html" aria-label="Haven Travels home"><span class="brand-mark" aria-hidden="true">H</span><span>Haven Travels</span></a>
+    <nav class="main-nav" id="main-nav" aria-label="Primary navigation"><a href="index.html">Home</a><a href="destinations.html">Destinations</a><a href="hotels.html">Stays</a><a href="cars.html">Car rentals</a><a href="tours.html">Tours</a><a href="contact.html">Contact</a></nav>
+    <div class="header-actions"><a class="phone-link" href="tel:+8801683015858">+8801683015858</a><button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-controls="main-nav" aria-expanded="false" aria-label="Open menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button><a class="btn btn-primary header-cta" href="contact.html">Book Now</a></div>
+  </header>
+  <main id="main">
+    <section class="page-hero"><div class="container"><p class="eyebrow">Booking desk</p><h1>Tell us what your client needs. We will shape the trip.</h1><p>Use this page for tour enquiries, hotel booking, car rental, corporate travel, or custom destination planning.</p></div></section>
+    <section class="section contact-section"><div class="container contact-grid"><div><p class="eyebrow">Talk to an expert</p><h2>Haven Travels advisors are ready.</h2><p>Send destination, number of travelers, dates, stay level, car needs, and budget. The frontend validates the enquiry and sends it securely through Formspree.</p><div class="contact-cards"><a href="mailto:hello@haventravels.example"><strong>Email</strong><span>hello@haventravels.example</span></a><a href="tel:+8801683015858"><strong>Phone</strong><span>+8801683015858</span></a></div></div><form class="contact-form" action="https://formspree.io/f/xykpavkz" method="POST" data-contact-form novalidate><label><span>Name</span><input type="text" name="name" placeholder="Your name" required></label><label><span>Email</span><input type="email" name="email" placeholder="you@example.com" required></label><label><span>Travel Need</span><select name="need" required><option value="">Select one</option><option>Tour package</option><option>Stay booking</option><option>Car rental</option><option>Custom destination</option></select></label><label><span>Message</span><textarea name="message" rows="5" placeholder="Tell us about your trip" required></textarea></label><button class="btn btn-primary full" type="submit">Send Message</button><p class="form-note" data-contact-message aria-live="polite"></p></form></div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-bottom"><span>Copyright 2026 Haven Travels.</span><a href="index.html">Back Home</a></div></footer>
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+  <script src="script.js" defer></script>
+</body>
+</html>

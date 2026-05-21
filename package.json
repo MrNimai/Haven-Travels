@@ -1,0 +1,22 @@
+{
+  "name": "routex-travel-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Production-ready frontend website for a premium travel agency.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "echo Static frontend build complete",
+    "check": "node --check script.js && node --check server.js"
+  },
+  "keywords": [
+    "travel",
+    "agency",
+    "frontend",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "RouteX Travel",
+  "license": "UNLICENSED"
+}

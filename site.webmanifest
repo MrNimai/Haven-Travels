@@ -1,0 +1,10 @@
+{
+  "name": "RouteX Travel",
+  "short_name": "RouteX",
+  "description": "Premium tours, hotels, car rentals, and custom travel planning.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#f7e600",
+  "icons": []
+}

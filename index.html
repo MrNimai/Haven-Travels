@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7e600">
+  <meta name="description" content="Haven Travels is a premium travel agency website for curated tours, hotels, car rentals, expert trip planning, and secure travel booking.">
+  <meta name="keywords" content="travel agency, tour booking, hotel booking, car rental, vacation packages, Haven Travels">
+  <meta name="author" content="Haven Travels">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Haven Travels - Premium Tour and Hotel Booking">
+  <meta property="og:description" content="Book unforgettable journeys with curated tours, premium hotels, cars, expert guides, and 24/7 travel support.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?q=80&w=2070">
+  <meta property="og:url" content="https://haventravels.example.com/">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Haven Travels - Premium Tours, Stays and Car Rentals</title>
+  <link rel="canonical" href="https://haventravels.example.com/">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=2000&q=85">
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <a class="brand" href="index.html" aria-label="Haven Travels home">
+      <span class="brand-mark" aria-hidden="true">H</span>
+      <span>Haven Travels</span>
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="hotels.html">Stays</a>
+      <a href="cars.html">Car rentals</a>
+      <a href="tours.html">Tours</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="phone-link" href="tel:+18005550199">+8801683015858</a>
+      <button class="icon-btn" type="button" data-search-open aria-label="Open search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.35-4.35m1.35-5.15a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0Z"/></svg>
+      </button>
+      <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-controls="main-nav" aria-expanded="false" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <a class="btn btn-primary header-cta" href="contact.html">Book Now</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="home" class="hero">
+      <div class="hero-media" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Luxury travel experiences</p>
+          <h1>Journey Beyond The Ordinary</h1>
+          <p>Discover curated destinations, luxury stays, private car rentals, and unforgettable experiences.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="destinations.html">Explore Destinations</a>
+          </div>
+          
+        </div>
+
+        <form id="booking" class="booking-panel" data-booking-form novalidate>
+          <div class="form-heading">
+            <span>Fast enquiry</span>
+            <strong>Plan your journey</strong>
+          </div>
+          <label>
+            <span>Destination</span>
+            <select name="destination" required>
+              <option value="">Select destination</option>
+              <option>Maldives</option>
+              <option>Paris</option>
+              <option>Dubai</option>
+              <option>Switzerland</option>
+              <option>Bali</option>
+              <option>Dhaka</option>
+              <option>Thailand</option>
+              <option>Netherlands</option>
+              <option>New York</option>
+            </select>
+          </label>
+          <div class="form-row">
+            <label>
+              <span>Date</span>
+              <input type="date" name="checkin" required>
+            </label>
+            <label>
+              <span>Time</span>
+              <input type="time" name="Time" required>
+            </label>
+          </div>
+          <div class="form-row">
+            <label>
+              <span>Guests</span>
+              <input type="number" name="guests" min="1" max="20" value="2" required>
+            </label>
+            <label>
+              <span>Budget</span>
+              <select name="budget" required>
+                <option value="">Select</option>
+                <option>$800 - $1,500</option>
+                <option>$1,500 - $3,000</option>
+                <option>$3,000-$5,000</option>
+              </select>
+            </label>
+          </div>
+          <button class="btn btn-primary full" type="submit">Request Trip Plan</button>
+          <p class="form-note" data-booking-message aria-live="polite">A travel advisor will reply within 24 hours.</p>
+        </form>
+      </div>
+    </section>
+
+    <section id="destinations" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Top destinations</p>
+            <h2>Places your clients will instantly trust.</h2>
+          </div>
+          <a class="btn btn-outline" href="destinations.html">View All</a>
+        </div>
+        <div class="destination-grid" data-destinations></div>
+      </div>
+    </section>
+
+    <section id="tours" class="section section-soft">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Featured tours</p>
+            <h2>Best-selling travel packages.</h2>
+          </div>
+          <div class="filter-tabs" role="tablist" aria-label="Tour category filters">
+            <button class="active" type="button" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" data-filter="beach" role="tab" aria-selected="false">Beach</button>
+            <button type="button" data-filter="city" role="tab" aria-selected="false">City</button>
+            <button type="button" data-filter="mountain" role="tab" aria-selected="false">Mountain</button>
+          </div>
+        </div>
+        <div class="tour-grid" data-tours></div>
+      </div>
+    </section>
+
+    <section class="section trust-band">
+      <div class="container trust-grid">
+        <div>
+          <p class="eyebrow">Why choose Haven Travels</p>
+          <h2>Built for serious travel business, not just pretty pictures.</h2>
+        </div>
+        <div class="trust-list">
+          <article><strong>Verified Partners</strong><span>Every hotel, guide, and transport vendor is reviewed before clients arrive.</span></article>
+          <article><strong>Transparent Pricing</strong><span>Clear package totals, no surprise checkout fees, and flexible upgrades.</span></article>
+          <article><strong>Emergency Support</strong><span>24/7 traveler support for schedule changes, delays, and urgent help.</span></article>
+          <article><strong>Custom Itineraries</strong><span>Packages can be shaped by budget, pace, interests, and group type.</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="hotels" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Premium stays</p>
+            <h2>Hotels that make the booking feel safe.</h2>
+          </div>
+          <a class="btn btn-outline" href="hotels.html">View Stays</a>
+        </div>
+        <div class="hotel-grid" data-hotels></div>
+      </div>
+    </section>
+
+    <section id="fleet" class="section section-aqua">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Private transport</p>
+            <h2>Comfortable cars for airport and city travel.</h2>
+          </div>
+          <a class="btn btn-outline" href="cars.html">View Car Rentals</a>
+        </div>
+        <div class="fleet-grid" data-fleet></div>
+      </div>
+    </section>
+
+    <section class="section split-section">
+      <div class="container split-grid">
+        <div class="story-media">
+          <img src="Featured-image-Dubai-UAE-1244x700.jpg" alt="Travelers enjoying a boat tour" loading="lazy">
+        </div>
+        <div class="story-content">
+          <p class="eyebrow">Agency promise</p>
+          <h2>We sell peace of mind before we sell the destination.</h2>
+          <p>A professional travel website should answer the client questions before they ask: where will I stay, who guides me, what is included, how do I pay, and who helps if plans change?</p>
+          <ul class="check-list">
+            <li>Dedicated trip consultant from enquiry to return.</li>
+            <li>Curated tours, hotels, transfers, and local experiences.</li>
+            <li>Clear cancellation terms and secure payment workflow.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Client reviews</p>
+            <h2>Travelers remember the details.</h2>
+          </div>
+        </div>
+        <div class="review-grid" data-reviews></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Talk to an expert</p>
+          <h2>Ready to build a profitable travel brand?</h2>
+          <p>Send the enquiry, collect leads, and guide clients toward tours, hotels, and transport in one polished experience.</p>
+          <div class="contact-cards">
+            <a href="mailto:hello@haventravels.example"><strong>Email</strong><span>hello@haventravels.example</span></a>
+            <a href="tel:+8801683015858"><strong>Phone</strong><span>+8801683015858</span></a>
+          </div>
+        </div>
+        <form class="contact-form" action="https://formspree.io/f/xykpavkz" method="POST" data-contact-form novalidate>
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" placeholder="Your name" required>
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" placeholder="you@example.com" required>
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="5" placeholder="Tell us about your trip" required></textarea>
+          </label>
+          <button class="btn btn-primary full" type="submit">Send Message</button>
+          <p class="form-note" data-contact-message aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="index.html" aria-label="Haven Travels home">
+          <span class="brand-mark" aria-hidden="true">H</span>
+          <span>Haven Travels</span>
+        </a>
+        <p>Premium travel agency for curated tours, stays, car rentals, and custom trip planning.</p>
+      </div>
+      <div>
+        <h3>Company</h3>
+        <a href="destinations.html">Destinations</a>
+        <a href="tours.html">Tour Packages</a>
+        <a href="hotels.html">Stays</a>
+      </div>
+      <div>
+        <h3>Services</h3>
+        <a href="contact.html">Trip Planning</a>
+        <a href="cars.html">Car Rentals</a>
+        <a href="contact.html">Corporate Travel</a>
+      </div>
+      <div>
+        <h3>Newsletter</h3>
+        <form class="newsletter" data-newsletter-form novalidate>
+          <input type="email" name="email" placeholder="Email address" aria-label="Email address" required>
+          <button class="btn btn-primary" type="submit">Join</button>
+        </form>
+        <p class="form-note" data-newsletter-message aria-live="polite"></p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+        <span>Copyright 2026 Haven Travels. All rights reserved.</span>
+      <a href="index.html">Back to top</a>
+    </div>
+  </footer>
+
+  <dialog class="search-dialog" data-search-dialog>
+    <form method="dialog" class="dialog-card">
+      <button class="icon-btn dialog-close" type="submit" aria-label="Close search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <label>
+        <span>Search packages</span>
+        <input type="search" placeholder="Try Maldives, Dubai, Paris..." data-site-search>
+      </label>
+      <div class="search-results" data-search-results></div>
+    </form>
+  </dialog>
+
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+  <script src="script.js" defer></script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "TravelAgency",
+      "name": "Haven Travels",
+      "url": "https://haventravels.example.com/",
+      "logo": "https://haventravels.example.com/icon-512.png",
+      "description": "Premium travel agency for curated tours, stay booking, car rentals, and custom trip planning.",
+      "telephone": "+8801683015858",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "112 Harbor Avenue",
+        "addressLocality": "New York",
+        "addressRegion": "NY",
+        "postalCode": "10004",
+        "addressCountry": "US"
+      },
+      "sameAs": [
+        "https://www.facebook.com/",
+        "https://www.instagram.com/",
+        "https://www.linkedin.com/"
+      ]
+    }
+  </script>
+</body>
+</html>

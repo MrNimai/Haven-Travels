@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Haven Travels destinations with curated packages, best travel seasons, highlights, and starting prices.">
+  <title>Destinations - Haven Travels</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="destinations">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" data-header>
+    <a class="brand" href="index.html" aria-label="Haven Travels home"><span class="brand-mark" aria-hidden="true">H</span><span>Haven Travels</span></a>
+    <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+      <a href="index.html">Home</a><a href="destinations.html">Destinations</a><a href="hotels.html">Stays</a><a href="cars.html">Car rentals</a><a href="tours.html">Tours</a><a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a class="phone-link" href="tel:+8801683015858">+8801683015858</a>
+      <button class="icon-btn" type="button" data-search-open aria-label="Open search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.35-4.35m1.35-5.15a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0Z"/></svg></button>
+      <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-controls="main-nav" aria-expanded="false" aria-label="Open menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <a class="btn btn-primary header-cta" href="contact.html">Book Now</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Travel catalog</p>
+        <h1>Destinations with different visual styles and real booking details.</h1>
+        <p>Each destination card uses a distinct editorial layout and opens a full detail page with highlights, season, pricing, and trip context.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container">
+        <div class="catalog-bar"><span data-result-count>8 curated destinations</span><a class="btn btn-outline" href="contact.html">Request Custom Destination</a></div>
+        <form class="customizer-panel" data-catalog-controls="destinations" aria-label="Customize destinations">
+          <label><span>Search</span><input type="search" name="search" placeholder="Search country, region, highlight"></label>
+          <label><span>Region</span><select name="region"><option value="all">All regions</option><option>Indian Ocean</option><option>Western Europe</option><option>Central Europe</option><option>Middle East</option><option>Southeast Asia</option><option>South Asia</option><option>Mediterranean</option><option>East Asia</option></select></label>
+          <label><span>Budget</span><select name="budget"><option value="all">Any budget</option><option value="under-1000">Under $1,000</option><option value="1000-1400">$1,000 - $1,400</option><option value="over-1400">Over $1,400</option></select></label>
+          <label><span>Sort</span><select name="sort"><option value="recommended">Recommended</option><option value="price-low">Price low to high</option><option value="price-high">Price high to low</option><option value="packages-high">Most packages</option><option value="name">Name A-Z</option></select></label>
+          <button class="btn btn-outline" type="reset">Reset</button>
+        </form>
+        <div class="destination-grid expanded" data-destinations></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-bottom"><span>Copyright 2026 Haven Travels.</span><a href="index.html">Back Home</a></div></footer>
+  <dialog class="search-dialog" data-search-dialog><form method="dialog" class="dialog-card"><button class="icon-btn dialog-close" type="submit" aria-label="Close search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button><label><span>Search packages</span><input type="search" placeholder="Try Maldives, Dubai, Paris..." data-site-search></label><div class="search-results" data-search-results></div></form></dialog>
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+  <script src="script.js" defer></script>
+</body>
+</html>
